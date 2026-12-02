@@ -1,0 +1,10 @@
+uuid: e3cd4fb2-8c95-4b20-8c33-8d0e5f503a59
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: M7yqicYkU36hRy5p9drAaGBBihhUD1OyujFrAaQ93ZE
+id: html_time
+label: 'HTML Время'
+locked: true
+pattern: 'H:i:s'

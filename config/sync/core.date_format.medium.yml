@@ -1,0 +1,10 @@
+uuid: 019832ab-d2c1-4585-a556-285eab7161f8
+langcode: ru
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: q7pDV2d9qFh1IVqvymOxUUYGSziZDeg961wURC0cSLs
+id: medium
+label: 'Средняя дата по умолчанию'
+locked: false
+pattern: 'D, j M Y - H:i'

@@ -1,0 +1,13 @@
+uuid: af67170d-47a4-49a6-9442-0cf71f0dbb76
+langcode: ru
+status: true
+dependencies:
+  enforced:
+    theme:
+      - olivero
+_core:
+  default_config_hash: z7ynTCss9wwEi8ojENJ08qx44RN6leI-tqoN2o5QzdE
+id: olivero_medium
+label: 'Olivero Средний'
+locked: false
+pattern: 'j F Y'
