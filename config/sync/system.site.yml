@@ -2,8 +2,8 @@ _core:
   default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
 langcode: ru
 uuid: af9db905-b9ae-44fd-8621-fb88bad47010
-name: Drupal
-mail: ''
+name: Դասացուցակ
+mail: dc@example.com
 slogan: ''
 page:
   403: ''

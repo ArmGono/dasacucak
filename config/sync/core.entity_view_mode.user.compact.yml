@@ -1,5 +1,5 @@
 uuid: c2bb6a3e-6f67-4541-983f-d965ec8e6ad4
-langcode: en
+langcode: ru
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: TtD7OuGskOsQfoGyxXkrdtllBpR37J19d5BMQDZWJgA
 id: user.compact
-label: Compact
+label: Компактный
 description: ''
 targetEntityType: user
 cache: true

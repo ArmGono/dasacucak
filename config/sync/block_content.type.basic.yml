@@ -1,10 +1,10 @@
 uuid: a0c0e925-daa7-4b17-9102-97ce4fecf22c
-langcode: en
+langcode: ru
 status: true
 dependencies: {  }
 _core:
   default_config_hash: pQP5iQy4SdhAMVcjDUncCfkJmTofnHVtXrsMzx4k6Yk
 id: basic
-label: 'Basic block'
+label: 'Базовый блок'
 revision: false
-description: 'A basic block contains a title and a body.'
+description: 'Базовый блок, содержащий заголовок и текст.'

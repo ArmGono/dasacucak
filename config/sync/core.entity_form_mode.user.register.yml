@@ -1,5 +1,5 @@
 uuid: bfd9389b-34be-435b-bacb-33a3e048495f
-langcode: en
+langcode: ru
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: 1TFiplNN7Wmj_DtVLLLP-NLPYpZJdAswKY-vTrYgFyo
 id: user.register
-label: Register
+label: Регистрация
 description: null
 targetEntityType: user
 cache: true

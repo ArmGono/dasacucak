@@ -1,10 +1,10 @@
 uuid: b1f5929d-dc3a-4c81-9f45-5125d4c91cce
-langcode: en
+langcode: ru
 status: true
 dependencies: {  }
 _core:
   default_config_hash: M_Bh81osDyUQ4wV0GgU_NdBNqkzM87sLxjaCdFj9mnw
 id: account
-label: 'User account menu'
-description: 'Links related to the active user account'
+label: 'Меню учётной записи пользователя'
+description: 'Ссылки, относящиеся к учётной записи активного пользователя'
 locked: true

@@ -1,5 +1,5 @@
 uuid: c46dc9cd-3fb2-4d70-96cb-df3296a9a5e7
-langcode: en
+langcode: ru
 status: true
 dependencies:
   theme:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_tasks_block
 settings:
   id: local_tasks_block
-  label: 'Secondary tabs'
+  label: 'Дополнительные вкладки'
   label_display: '0'
   provider: core
   primary: false

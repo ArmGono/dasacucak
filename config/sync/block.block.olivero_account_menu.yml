@@ -1,5 +1,5 @@
 uuid: 1699f5db-7b5f-4285-81c7-4592a090ef02
-langcode: en
+langcode: ru
 status: true
 dependencies:
   config:
@@ -18,7 +18,7 @@ provider: null
 plugin: 'system_menu_block:account'
 settings:
   id: 'system_menu_block:account'
-  label: 'User account menu'
+  label: 'Меню учётной записи пользователя'
   label_display: '0'
   provider: system
   level: 1

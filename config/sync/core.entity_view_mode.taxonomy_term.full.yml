@@ -1,5 +1,5 @@
 uuid: ad28d38d-52cc-4f2a-80b4-8accb45ec9bf
-langcode: en
+langcode: ru
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: iukUENpf8CFvjZbGGacKX_Ges0-lU9z6zvsd32P6kbo
 id: taxonomy_term.full
-label: 'Taxonomy term page'
+label: 'Страница термина таксономии'
 description: ''
 targetEntityType: taxonomy_term
 cache: true

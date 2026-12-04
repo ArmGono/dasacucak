@@ -1,11 +1,11 @@
 uuid: 1f180fde-c7e7-4162-be4b-9b85af207bac
-langcode: en
+langcode: ru
 status: true
 dependencies: {  }
 _core:
   default_config_hash: 35CefWbnzaiytcg3acexxz_GTvuwIjYd_ZTcmmR-tXA
 id: zxx
-label: 'Not applicable'
+label: 'Не применимо'
 direction: ltr
 weight: 3
 locked: true

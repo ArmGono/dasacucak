@@ -1,5 +1,5 @@
 uuid: 4caf4db4-043f-4fed-b0ba-a121453dd823
-langcode: en
+langcode: ru
 status: true
 dependencies:
   config:
@@ -13,8 +13,8 @@ id: user.user.user_picture
 field_name: user_picture
 entity_type: user
 bundle: user
-label: Picture
-description: 'Your virtual face or picture.'
+label: Изображение
+description: 'Ваше виртуальное лицо или изображение'
 required: false
 translatable: true
 default_value: {  }
