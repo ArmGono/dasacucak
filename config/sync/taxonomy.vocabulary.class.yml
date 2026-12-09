@@ -1,0 +1,9 @@
+uuid: 2fef764a-7a0b-47b0-9ae6-ebc6219aad6d
+langcode: ru
+status: true
+dependencies: {  }
+name: Դասարան
+vid: class
+description: null
+weight: 0
+new_revision: false

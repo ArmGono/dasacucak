@@ -1,0 +1,11 @@
+uuid: 57677708-fe77-4ef4-b090-db8336d81c2c
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.class
+id: taxonomy_term.class
+target_entity_type_id: taxonomy_term
+target_bundle: class
+default_langcode: site_default
+language_alterable: false
