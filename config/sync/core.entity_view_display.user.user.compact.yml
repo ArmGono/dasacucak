@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.user.compact
+    - field.field.user.user.field_class
     - field.field.user.user.user_picture
     - image.style.thumbnail
   module:
@@ -28,5 +29,6 @@ content:
     weight: 0
     region: content
 hidden:
+  field_class: true
   langcode: true
   member_for: true

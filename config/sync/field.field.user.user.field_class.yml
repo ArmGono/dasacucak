@@ -1,0 +1,30 @@
+uuid: 90bad0ac-8156-4ece-9606-0ef06c7085f3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_class
+    - taxonomy.vocabulary.class
+  module:
+    - user
+id: user.user.field_class
+field_name: field_class
+entity_type: user
+bundle: user
+label: Դասարան
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      class: class
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
