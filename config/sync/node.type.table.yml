@@ -1,0 +1,17 @@
+uuid: b46870d5-b7ce-47e2-9686-205ed489f734
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Դասացուցակ
+type: table
+description: null
+help: null
+new_revision: false
+preview_mode: 0
+display_submitted: false

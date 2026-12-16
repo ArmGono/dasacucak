@@ -1,0 +1,36 @@
+uuid: ac687eab-2a1e-44a9-94ac-5a449c8f0dc3
+langcode: ru
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_shabat_va_or
+field_name: field_shabat_va_or
+entity_type: node
+type: list_integer
+settings:
+  allowed_values:
+    -
+      value: 1
+      label: Երկուշաբթի
+    -
+      value: 2
+      label: Երեքշաբթի
+    -
+      value: 3
+      label: Չորեքշաբթի
+    -
+      value: 4
+      label: Հինգշաբթի
+    -
+      value: 5
+      label: Ուրբաթ
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

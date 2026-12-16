@@ -1,0 +1,18 @@
+uuid: c1888c7f-38f1-4e33-ba42-51b3d2f69019
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.table
+id: node.table.title
+field_name: title
+entity_type: node
+bundle: table
+label: Անվանում
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

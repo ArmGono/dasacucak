@@ -1,0 +1,21 @@
+uuid: faf9f454-54d7-4619-8be0-f53fa3b63dde
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_shabat_va_or
+    - node.type.table
+  module:
+    - options
+id: node.table.field_shabat_va_or
+field_name: field_shabat_va_or
+entity_type: node
+bundle: table
+label: 'Շաբաթվա օր'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

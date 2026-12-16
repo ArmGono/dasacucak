@@ -1,0 +1,11 @@
+uuid: a1a05cb7-b284-4716-b277-3ede25af7473
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.table
+id: node.table
+target_entity_type_id: node
+target_bundle: table
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,29 @@
+uuid: feb24bf8-7a20-42e4-b4d0-74267cefa30e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_teacher
+    - node.type.subject
+id: node.subject.field_teacher
+field_name: field_teacher
+entity_type: node
+bundle: subject
+label: Ուսուցիչ
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: true
+field_type: entity_reference

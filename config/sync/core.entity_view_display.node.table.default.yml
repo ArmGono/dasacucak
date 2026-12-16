@@ -1,0 +1,47 @@
+uuid: 1b20b8a4-0f35-4dd0-bc55-bb7524d4296e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.table.field_dasaran
+    - field.field.node.table.field_shabat_va_or
+    - field.field.node.table.field_subject
+    - node.type.table
+  module:
+    - options
+    - user
+id: node.table.default
+targetEntityType: node
+bundle: table
+mode: default
+content:
+  field_dasaran:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_shabat_va_or:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_subject:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

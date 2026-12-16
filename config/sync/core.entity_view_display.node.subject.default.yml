@@ -1,0 +1,29 @@
+uuid: ead9fb49-82d5-4e07-841f-37e2f44cb9e3
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.subject.field_teacher
+    - node.type.subject
+  module:
+    - user
+id: node.subject.default
+targetEntityType: node
+bundle: subject
+mode: default
+content:
+  field_teacher:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true
