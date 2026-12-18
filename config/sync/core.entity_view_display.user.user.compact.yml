@@ -29,6 +29,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_class: true
   langcode: true
   member_for: true
