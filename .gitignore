@@ -2,6 +2,7 @@
 /vendor/
 
 # Composer-managed Drupal contrib
+/web/core/
 /web/modules/contrib/
 /web/themes/contrib/
 /web/profiles/contrib/
@@ -30,3 +31,8 @@ Thumbs.db
 # Logs / temp
 *.log
 /tmp/
+
+
+# DBS
+*.sql
+*.gz
